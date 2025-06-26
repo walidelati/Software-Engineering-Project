@@ -1,0 +1,91 @@
+@startuml
+
+!theme plain
+top to bottom direction
+skinparam linetype ortho
+
+class AbandonedShip
+class AbandonedStation
+class AlienCabin
+enum AlienColor << enumeration >>
+class Battery
+enum BoardLevel << enumeration >>
+class BoardTemplate
+class Cabin
+class Cannon
+class CargoCube
+class CargoHold
+class CargoHoldBase
+class CargoHoldRed
+enum CargoValue << enumeration >>
+class ClientHandler
+interface ClientNotifier << interface >>
+class CommodityShortage
+enum Connector << enumeration >>
+class ConstructionPhaseManager
+class Coordinate
+enum Direction << enumeration >>
+class Engine
+class Epidemic
+class Event
+class EventDeckManager
+class EventFactory
+class EventUtils
+class FinalScore
+class FlightPhaseManager
+class GameController
+enum GameMode << enumeration >>
+class GameServer
+class GameTui
+class LinkTile
+class MeteorShower
+class OpenSpace
+enum Orientation << enumeration >>
+class PendingChoice<T>
+class Pirates
+class Planet
+enum PlayerColor << enumeration >>
+class PlayerController
+class Resource
+class Sabotage
+class Score
+class ServerBroadcaster
+class Shield
+class Ship
+class ShipFactory
+class Slavers
+class Smugglers
+class Stardust
+class StarterCabin
+class Tile
+class TileLoader
+enum TileType << enumeration >>
+class WarZone
+
+AbandonedShip             -[#000082,plain]-^  Event                    
+AbandonedStation          -[#000082,plain]-^  Event                    
+AlienCabin                -[#000082,plain]-^  Tile                     
+Battery                   -[#000082,plain]-^  Tile                     
+Cabin                     -[#000082,plain]-^  Tile                     
+Cannon                    -[#000082,plain]-^  Tile                     
+CargoCube                 -[#000082,plain]-^  Resource                 
+CargoHold                 -[#000082,plain]-^  CargoHoldBase            
+CargoHoldBase             -[#000082,plain]-^  Tile                     
+CargoHoldRed              -[#000082,plain]-^  CargoHoldBase            
+ClientHandler             -[#008200,dashed]-^  ClientNotifier           
+CommodityShortage         -[#000082,plain]-^  Event                    
+Engine                    -[#000082,plain]-^  Tile                     
+Epidemic                  -[#000082,plain]-^  Event                    
+LinkTile                  -[#000082,plain]-^  Tile                     
+MeteorShower              -[#000082,plain]-^  Event                    
+OpenSpace                 -[#000082,plain]-^  Event                    
+Pirates                   -[#000082,plain]-^  Event                    
+Planet                    -[#000082,plain]-^  Event                    
+Sabotage                  -[#000082,plain]-^  Event                    
+Shield                    -[#000082,plain]-^  Tile                     
+Slavers                   -[#000082,plain]-^  Event                    
+Smugglers                 -[#000082,plain]-^  Event                    
+Stardust                  -[#000082,plain]-^  Event                    
+StarterCabin              -[#000082,plain]-^  Cabin                    
+WarZone                   -[#000082,plain]-^  Event                    
+@enduml

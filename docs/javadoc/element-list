@@ -1,0 +1,8 @@
+it.polimi.galaxy_trucker.controller
+it.polimi.galaxy_trucker.model
+it.polimi.galaxy_trucker.model.enums
+it.polimi.galaxy_trucker.model.event
+it.polimi.galaxy_trucker.model.resource
+it.polimi.galaxy_trucker.model.ship
+it.polimi.galaxy_trucker.network
+it.polimi.galaxy_trucker.view

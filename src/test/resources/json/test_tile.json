@@ -1,0 +1,89 @@
+[
+    {
+        "type": "StarterCabin",
+        "topConnector": "UNIVERSAL",
+        "rightConnector": "UNIVERSAL",
+        "bottomConnector": "UNIVERSAL",
+        "leftConnector": "UNIVERSAL",
+        "color": "BLUE",
+        "image": "0.png"
+    },
+    {
+        "type": "Cannon",
+        "power": 1,
+        "topConnector": "NONE",
+        "rightConnector": "NONE",
+        "bottomConnector": "SINGLE",
+        "leftConnector": "NONE",
+        "image": "4.png"
+    },
+    {
+        "type": "Engine",
+        "thrust": 2,
+        "topConnector": "NONE",
+        "rightConnector": "UNIVERSAL",
+        "bottomConnector": "NONE",
+        "leftConnector": "UNIVERSAL",
+        "image": "88.png"
+    },
+    {
+        "type": "CargoHold",
+        "size": 3,
+        "topConnector": "NONE",
+        "rightConnector": "NONE",
+        "bottomConnector": "NONE",
+        "leftConnector": "SINGLE",
+        "image": "140.png"
+    },
+    {
+        "type": "Battery",
+        "piles": 2,
+        "topConnector": "UNIVERSAL",
+        "rightConnector": "SINGLE",
+        "bottomConnector": "DOUBLE",
+        "leftConnector": "NONE",
+        "image": "97.png"
+    },
+    {
+        "type": "Shield",
+        "topConnector": "NONE",
+        "rightConnector": "SINGLE",
+        "bottomConnector": "UNIVERSAL",
+        "leftConnector": "SINGLE",
+        "image": "39.png"
+    },
+    {
+        "type": "LinkTile",
+        "topConnector": "SINGLE",
+        "rightConnector": "UNIVERSAL",
+        "bottomConnector": "DOUBLE",
+        "leftConnector": "UNIVERSAL",
+        "image": "59.png"
+    },
+    {
+        "type": "Cabin",
+        "topConnector": "SINGLE",
+        "rightConnector": "DOUBLE",
+        "bottomConnector": "SINGLE",
+        "leftConnector": "SINGLE",
+        "image": "115.png"
+    },
+    {
+        "type": "AlienCabin",
+        "topConnector": "DOUBLE",
+        "rightConnector": "NONE",
+        "bottomConnector": "NONE",
+        "leftConnector": "UNIVERSAL",
+        "alienColor": "BROWN",
+        "image": "47.png"
+    },
+    {
+        "type": "CargoHoldRed",
+        "size": 1,
+        "topConnector": "NONE",
+        "rightConnector": "DOUBLE",
+        "bottomConnector": "SINGLE",
+        "leftConnector": "UNIVERSAL",
+        "image": "146.png"
+    }
+]

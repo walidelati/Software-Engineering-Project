@@ -1,0 +1,58 @@
+[
+    {
+        "type": "TEST_FLIGHT",
+        "event": "OpenSpace",
+        "nameImage": "GT-cards_I_IT_015"
+    },
+    {
+        "type": "TEST_FLIGHT",
+        "event": "MeteorShower",
+        "nameImage": "GT-cards_I_IT_019",
+        "direction": [
+            "TOP",
+            "LEFT"
+        ],
+        "size": [
+            2,
+            1
+        ]
+    },
+    {
+        "type": "LEVEL_2",
+        "event": "Pirates",
+        "nameImage": "GT-cards_II_IT_013",
+        "requiredFirepower": 6,
+        "enemyCannonadesOnLoss": [
+            {
+                "damageValue": 4,
+                "direction": "TOP"
+            }
+        ],
+        "creditRewardOnWin": 7,
+        "daysLostOnWin": 2
+    },
+    {
+        "type": "LEVEL_2",
+        "event": "WarZone",
+        "nameImage": "GT-cards_II_IT_0116",
+        "leastCrewLosesDays": 3,
+        "leastEnginePowerLosesCrew": 2,
+        "leastFirepowerSuffersCannonades": [
+            {
+                "type": "light",
+                "direction": "BOTTOM"
+            }
+        ]
+    },
+    {
+        "type": "LEVEL_I",
+        "event": "Planet",
+        "nameImage": "GT-cards_I_IT_0113",
+        "cargo": {
+            "1": [
+                "RED"
+            ]
+        },
+        "daysLost": 1
+    }
+]

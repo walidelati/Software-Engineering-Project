@@ -1,0 +1,351 @@
+[
+  {
+    "type": "TEST_FLIGHT",
+    "event": "OpenSpace",
+    "nameImage": "GT-cards_I_IT_015",
+    "requiredEngines": 1
+  },
+  {
+    "type": "TEST_FLIGHT",
+    "event": "MeteorShower",
+    "nameImage": "GT-cards_I_IT_019",
+    "direction": [
+      "TOP",
+      "LEFT",
+      "RIGHT"
+    ],
+    "size": [
+      2,
+      1,
+      1
+    ]
+  },
+  {
+    "type": "TEST_FLIGHT",
+    "event": "Planet",
+    "nameImage": "GT-cards_I_IT_0113",
+    "cargo": {
+      "1": [
+        "RED",
+        "RED"
+      ],
+      "2": [
+        "RED",
+        "BLUE",
+        "BLUE"
+      ],
+      "3": [
+        "YELLOW"
+      ]
+    },
+    "daysLost": 1
+  },
+  {
+    "type": "TEST_FLIGHT",
+    "event": "AbandonedStation",
+    "nameImage": "GT-cards_I_IT_0119",
+    "requiredCrew": 5,
+    "cargoReward": [
+      "YELLOW",
+      "GREEN"
+    ],
+    "daysLost": 1
+  },
+  {
+    "type": "TEST_FLIGHT",
+    "event": "AbandonedShip",
+    "nameImage": "GT-cards_I_IT_0118",
+    "requiredCrew": 3,
+    "creditReward": 4,
+    "daysLost": 1
+  },
+  {
+    "type": "TEST_FLIGHT",
+    "event": "Pirates",
+    "nameImage": "GT-cards_I_IT_013",
+    "requiredFirepower": 5,
+    "enemyCannonadesOnLoss": [
+      {
+        "damageValue": 3,
+        "direction": "TOP"
+      },
+      {
+        "damageValue": 4,
+        "direction": "TOP"
+      },
+      {
+        "damageValue": 3,
+        "direction": "TOP"
+      }
+    ],
+    "creditRewardOnWin": 4,
+    "daysLostOnWin": 1
+  },
+  {
+    "type": "TEST_FLIGHT",
+    "event": "Smugglers",
+    "nameImage": "GT-cards_I_IT_012",
+    "requiredFirepower": 4,
+    "cargoLostOnDefeat": 2,
+    "cargoRewardOnWin": [
+      "YELLOW",
+      "GREEN",
+      "BLUE"
+    ],
+    "daysLostOnWin": 1
+  },
+  {
+    "type": "TEST_FLIGHT",
+    "event": "Stardust",
+    "nameImage": "GT-cards_I_IT_STARDUST.png"
+  },
+  {
+    "type": "LEVEL_2",
+    "event": "MeteorShower",
+    "nameImage": "GT-cards_II_IT_019",
+    "direction": [
+      "TOP",
+      "TOP",
+      "LEFT",
+      "LEFT",
+      "LEFT"
+    ],
+    "size": [
+      1,
+      1,
+      2,
+      1,
+      1
+    ]
+  },
+  {
+    "type": "LEVEL_2",
+    "event": "MeteorShower",
+    "nameImage": "GT-cards_II_IT_0110",
+    "direction": [
+      "TOP",
+      "TOP",
+      "BOTTOM",
+      "BOTTOM"
+    ],
+    "size": [
+      2,
+      2,
+      1,
+      1
+    ]
+  },
+  {
+    "type": "LEVEL_2",
+    "event": "MeteorShower",
+    "nameImage": "GT-cards_II_IT_0111",
+    "direction": [
+      "TOP",
+      "TOP",
+      "RIGHT",
+      "RIGHT",
+      "RIGHT"
+    ],
+    "size": [
+      1,
+      1,
+      2,
+      1,
+      1
+    ]
+  },
+  {
+    "type": "LEVEL_2",
+    "event": "OpenSpace",
+    "nameImage": "GT-cards_II_IT_016"
+  },
+  {
+    "type": "LEVEL_2",
+    "event": "OpenSpace",
+    "nameImage": "GT-cards_II_IT_017"
+  },
+  {
+    "type": "LEVEL_2",
+    "event": "OpenSpace",
+    "nameImage": "GT-cards_II_IT_018"
+  },
+  {
+    "type": "LEVEL_2",
+    "event": "Pirates",
+    "nameImage": "GT-cards_I_IT_013",
+    "requiredFirepower": 5,
+    "enemyCannonadesOnLoss": [
+      {
+        "damageValue": 3,
+        "direction": "TOP"
+      },
+      {
+        "damageValue": 4,
+        "direction": "TOP"
+      },
+      {
+        "damageValue": 3,
+        "direction": "TOP"
+      }
+    ],
+    "creditRewardOnWin": 4,
+    "daysLostOnWin": 2
+  },
+  {
+    "type": "LEVEL_2",
+    "event": "Pirates",
+    "nameImage": "GT-cards_II_IT_013",
+    "requiredFirepower": 6,
+    "enemyCannonadesOnLoss": [
+      {
+        "damageValue": 4,
+        "direction": "TOP"
+      },
+      {
+        "damageValue": 3,
+        "direction": "TOP"
+      },
+      {
+        "damageValue": 4,
+        "direction": "TOP"
+      }
+    ],
+    "creditRewardOnWin": 7,
+    "daysLostOnWin": 2
+  },
+  {
+    "type": "LEVEL_2",
+    "event": "Smugglers",
+    "nameImage": "GT-cards_II_IT_012",
+    "requiredFirepower": 8,
+    "cargoLostOnDefeat": 3,
+    "cargoRewardOnWin": [
+      "RED",
+      "YELLOW",
+      "YELLOW"
+    ],
+    "daysLostOnWin": 1
+  },
+  {
+    "type": "LEVEL_2",
+    "event": "WarZone",
+    "nameImage": "GT-cards_II_IT_0116",
+    "leastCrewLosesDays": 3,
+    "leastEnginePowerLosesCrew": 2,
+    "leastFirepowerSuffersCannonades": [
+      {
+        "type": "light",
+        "direction": "BOTTOM"
+      },
+      {
+        "type": "heavy",
+        "direction": "BOTTOM"
+      }
+    ]
+  },
+  {
+    "type": "LEVEL_2",
+    "event": "AbandonedStation",
+    "nameImage": "GT-cards_II_IT_0119",
+    "requiredCrew": 7,
+    "cargoReward": [
+      "RED",
+      "YELLOW"
+    ],
+    "daysLost": 2
+  },
+  {
+    "type": "LEVEL_2",
+    "event": "AbandonedShip",
+    "nameImage": "GT-cards_II_IT_0117",
+    "requiredCrew": 4,
+    "creditReward": 6,
+    "daysLost": 1
+  },
+  {
+    "type": "LEVEL_2",
+    "event": "Planet",
+    "nameImage": "GT-cards_II_IT_0115",
+    "cargo": {
+      "1": [
+        "GREEN",
+        "GREEN",
+        "GREEN",
+        "GREEN"
+      ],
+      "2": [
+        "YELLOW",
+        "YELLOW"
+      ],
+      "3": [
+        "BLUE",
+        "BLUE",
+        "BLUE",
+        "BLUE"
+      ]
+    },
+    "daysLost": 3
+  },
+  {
+    "type": "LEVEL_2",
+    "event": "Planet",
+    "nameImage": "GT-cards_II_IT_0112",
+    "cargo": {
+      "1": [
+        "RED",
+        "RED",
+        "RED",
+        "YELLOW"
+      ],
+      "2": [
+        "RED",
+        "RED",
+        "GREEN",
+        "GREEN"
+      ],
+      "3": [
+        "RED",
+        "BLUE",
+        "BLUE",
+        "BLUE",
+        "BLUE"
+      ]
+    },
+    "daysLost": 4
+  },
+  {
+    "type": "LEVEL_2",
+    "event": "Stardust",
+    "nameImage": "GT-cards_II_IT_STARDUST.png"
+  },
+  {
+    "type": "LEVEL_2",
+    "event": "Epidemic",
+    "nameImage": "GT-cards_II_IT_EPIDEMIC.png"
+  },
+  {
+    "type": "LEVEL_2",
+    "event": "Sabotage",
+    "nameImage": "GT-cards_II_IT_SABOTAGE.png"
+  },
+  {
+    "type": "LEVEL_2",
+    "event": "Slavers",
+    "nameImage": "GT-cards_II_IT_SLAVERS.png",
+    "requiredFirepower": 7,
+    "crewLostOnDefeat": 2,
+    "creditRewardOnWin": 8,
+    "daysLostOnWin": 2
+  },
+  {
+    "type": "LEVEL_2",
+    "event": "CommodityShortage",
+    "nameImage": "GT-cards_II_IT_COMM_SHORTAGE.png",
+    "cargo": [
+      "YELLOW",
+      "BLUE",
+      "GREEN"
+    ],
+    "daysLost": 1
+  }
+]

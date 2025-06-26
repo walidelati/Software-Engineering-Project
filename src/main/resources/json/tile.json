@@ -1,0 +1,1364 @@
+[
+  {
+    "type": "StarterCabin",
+    "topConnector": "UNIVERSAL",
+    "rightConnector": "UNIVERSAL",
+    "bottomConnector": "UNIVERSAL",
+    "leftConnector": "UNIVERSAL",
+    "color": "BLUE",
+    "image": "0.png"
+  },
+  {
+    "type": "StarterCabin",
+    "topConnector": "UNIVERSAL",
+    "rightConnector": "UNIVERSAL",
+    "bottomConnector": "UNIVERSAL",
+    "leftConnector": "UNIVERSAL",
+    "color": "RED",
+    "image": "1.png"
+  },
+  {
+    "type": "StarterCabin",
+    "topConnector": "UNIVERSAL",
+    "rightConnector": "UNIVERSAL",
+    "bottomConnector": "UNIVERSAL",
+    "leftConnector": "UNIVERSAL",
+    "color": "YELLOW",
+    "image": "2.png"
+  },
+  {
+    "type": "StarterCabin",
+    "topConnector": "UNIVERSAL",
+    "rightConnector": "UNIVERSAL",
+    "bottomConnector": "UNIVERSAL",
+    "leftConnector": "UNIVERSAL",
+    "color": "GREEN",
+    "image": "3.png"
+  },
+  {
+    "type": "Cannon",
+    "power": 1,
+    "topConnector": "NONE",
+    "rightConnector": "NONE",
+    "bottomConnector": "SINGLE",
+    "leftConnector": "NONE",
+    "image": "4.png"
+  },
+  {
+    "type": "Cannon",
+    "power": 1,
+    "topConnector": "NONE",
+    "rightConnector": "NONE",
+    "bottomConnector": "SINGLE",
+    "leftConnector": "NONE",
+    "image": "5.png"
+  },
+  {
+    "type": "Cannon",
+    "power": 1,
+    "topConnector": "NONE",
+    "rightConnector": "NONE",
+    "bottomConnector": "DOUBLE",
+    "leftConnector": "NONE",
+    "image": "6.png"
+  },
+  {
+    "type": "Cannon",
+    "power": 1,
+    "topConnector": "NONE",
+    "rightConnector": "NONE",
+    "bottomConnector": "DOUBLE",
+    "leftConnector": "NONE",
+    "image": "7.png"
+  },
+  {
+    "type": "Cannon",
+    "power": 1,
+    "topConnector": "NONE",
+    "rightConnector": "SINGLE",
+    "bottomConnector": "NONE",
+    "leftConnector": "NONE",
+    "image": "8.png"
+  },
+  {
+    "type": "Cannon",
+    "power": 1,
+    "topConnector": "NONE",
+    "rightConnector": "SINGLE",
+    "bottomConnector": "UNIVERSAL",
+    "leftConnector": "NONE",
+    "image": "9.png"
+  },
+  {
+    "type": "Cannon",
+    "power": 1,
+    "topConnector": "NONE",
+    "rightConnector": "UNIVERSAL",
+    "bottomConnector": "NONE",
+    "leftConnector": "SINGLE",
+    "image": "10.png"
+  },
+  {
+    "type": "Cannon",
+    "power": 1,
+    "topConnector": "NONE",
+    "rightConnector": "DOUBLE",
+    "bottomConnector": "NONE",
+    "leftConnector": "NONE",
+    "image": "11.png"
+  },
+  {
+    "type": "Cannon",
+    "power": 1,
+    "topConnector": "NONE",
+    "rightConnector": "DOUBLE",
+    "bottomConnector": "SINGLE",
+    "leftConnector": "NONE",
+    "image": "12.png"
+  },
+  {
+    "type": "Cannon",
+    "power": 1,
+    "topConnector": "NONE",
+    "rightConnector": "DOUBLE",
+    "bottomConnector": "UNIVERSAL",
+    "leftConnector": "NONE",
+    "image": "13.png"
+  },
+  {
+    "type": "Cannon",
+    "power": 1,
+    "topConnector": "NONE",
+    "rightConnector": "UNIVERSAL",
+    "bottomConnector": "SINGLE",
+    "leftConnector": "NONE",
+    "image": "14.png"
+  },
+  {
+    "type": "Cannon",
+    "power": 1,
+    "topConnector": "NONE",
+    "rightConnector": "NONE",
+    "bottomConnector": "NONE",
+    "leftConnector": "SINGLE",
+    "image": "15.png"
+  },
+  {
+    "type": "Cannon",
+    "power": 1,
+    "topConnector": "NONE",
+    "rightConnector": "NONE",
+    "bottomConnector": "DOUBLE",
+    "leftConnector": "SINGLE",
+    "image": "16.png"
+  },
+  {
+    "type": "Cannon",
+    "power": 1,
+    "topConnector": "NONE",
+    "rightConnector": "NONE",
+    "bottomConnector": "UNIVERSAL",
+    "leftConnector": "SINGLE",
+    "image": "17.png"
+  },
+  {
+    "type": "Cannon",
+    "power": 1,
+    "topConnector": "NONE",
+    "rightConnector": "SINGLE",
+    "bottomConnector": "SINGLE",
+    "leftConnector": "SINGLE",
+    "image": "18.png"
+  },
+  {
+    "type": "Cannon",
+    "power": 1,
+    "topConnector": "NONE",
+    "rightConnector": "DOUBLE",
+    "bottomConnector": "UNIVERSAL",
+    "leftConnector": "SINGLE",
+    "image": "19.png"
+  },
+  {
+    "type": "Cannon",
+    "power": 1,
+    "topConnector": "NONE",
+    "rightConnector": "NONE",
+    "bottomConnector": "NONE",
+    "leftConnector": "DOUBLE",
+    "image": "20.png"
+  },
+  {
+    "type": "Cannon",
+    "power": 1,
+    "topConnector": "NONE",
+    "rightConnector": "NONE",
+    "bottomConnector": "SINGLE",
+    "leftConnector": "DOUBLE",
+    "image": "21.png"
+  },
+  {
+    "type": "Cannon",
+    "power": 1,
+    "topConnector": "NONE",
+    "rightConnector": "NONE",
+    "bottomConnector": "UNIVERSAL",
+    "leftConnector": "DOUBLE",
+    "image": "22.png"
+  },
+  {
+    "type": "Cannon",
+    "power": 1,
+    "topConnector": "NONE",
+    "rightConnector": "SINGLE",
+    "bottomConnector": "NONE",
+    "leftConnector": "DOUBLE",
+    "image": "23.png"
+  },
+  {
+    "type": "Cannon",
+    "power": 1,
+    "topConnector": "NONE",
+    "rightConnector": "SINGLE",
+    "bottomConnector": "UNIVERSAL",
+    "leftConnector": "DOUBLE",
+    "image": "24.png"
+  },
+  {
+    "type": "Cannon",
+    "power": 1,
+    "topConnector": "NONE",
+    "rightConnector": "DOUBLE",
+    "bottomConnector": "DOUBLE",
+    "leftConnector": "DOUBLE",
+    "image": "25.png"
+  },
+  {
+    "type": "Cannon",
+    "power": 1,
+    "topConnector": "NONE",
+    "rightConnector": "NONE",
+    "bottomConnector": "DOUBLE",
+    "leftConnector": "UNIVERSAL",
+    "image": "26.png"
+  },
+  {
+    "type": "Cannon",
+    "power": 1,
+    "topConnector": "NONE",
+    "rightConnector": "DOUBLE",
+    "bottomConnector": "NONE",
+    "leftConnector": "UNIVERSAL",
+    "image": "27.png"
+  },
+  {
+    "type": "Cannon",
+    "power": 2,
+    "topConnector": "NONE",
+    "rightConnector": "NONE",
+    "bottomConnector": "SINGLE",
+    "leftConnector": "NONE",
+    "image": "28.png"
+  },
+  {
+    "type": "Cannon",
+    "power": 2,
+    "topConnector": "NONE",
+    "rightConnector": "NONE",
+    "bottomConnector": "DOUBLE",
+    "leftConnector": "NONE",
+    "image": "29.png"
+  },
+  {
+    "type": "Cannon",
+    "power": 2,
+    "topConnector": "NONE",
+    "rightConnector": "SINGLE",
+    "bottomConnector": "UNIVERSAL",
+    "leftConnector": "NONE",
+    "image": "30.png"
+  },
+  {
+    "type": "Cannon",
+    "power": 2,
+    "topConnector": "NONE",
+    "rightConnector": "UNIVERSAL",
+    "bottomConnector": "NONE",
+    "leftConnector": "NONE",
+    "image": "31.png"
+  },
+  {
+    "type": "Cannon",
+    "power": 2,
+    "topConnector": "NONE",
+    "rightConnector": "UNIVERSAL",
+    "bottomConnector": "DOUBLE",
+    "leftConnector": "NONE",
+    "image": "32.png"
+  },
+  {
+    "type": "Cannon",
+    "power": 2,
+    "topConnector": "NONE",
+    "rightConnector": "SINGLE",
+    "bottomConnector": "DOUBLE",
+    "leftConnector": "SINGLE",
+    "image": "33.png"
+  },
+  {
+    "type": "Cannon",
+    "power": 2,
+    "topConnector": "NONE",
+    "rightConnector": "DOUBLE",
+    "bottomConnector": "NONE",
+    "leftConnector": "SINGLE",
+    "image": "34.png"
+  },
+  {
+    "type": "Cannon",
+    "power": 2,
+    "topConnector": "NONE",
+    "rightConnector": "NONE",
+    "bottomConnector": "UNIVERSAL",
+    "leftConnector": "DOUBLE",
+    "image": "35.png"
+  },
+  {
+    "type": "Cannon",
+    "power": 2,
+    "topConnector": "NONE",
+    "rightConnector": "DOUBLE",
+    "bottomConnector": "SINGLE",
+    "leftConnector": "DOUBLE",
+    "image": "36.png"
+  },
+  {
+    "type": "Cannon",
+    "power": 2,
+    "topConnector": "NONE",
+    "rightConnector": "NONE",
+    "bottomConnector": "NONE",
+    "leftConnector": "UNIVERSAL",
+    "image": "37.png"
+  },
+  {
+    "type": "Cannon",
+    "power": 2,
+    "topConnector": "NONE",
+    "rightConnector": "NONE",
+    "bottomConnector": "SINGLE",
+    "leftConnector": "UNIVERSAL",
+    "image": "38.png"
+  },
+  {
+    "type": "Shield",
+    "topConnector": "NONE",
+    "rightConnector": "SINGLE",
+    "bottomConnector": "UNIVERSAL",
+    "leftConnector": "SINGLE",
+    "image": "39.png"
+  },
+  {
+    "type": "Shield",
+    "topConnector": "SINGLE",
+    "rightConnector": "NONE",
+    "bottomConnector": "SINGLE",
+    "leftConnector": "SINGLE",
+    "image": "40.png"
+  },
+  {
+    "type": "Shield",
+    "topConnector": "DOUBLE",
+    "rightConnector": "SINGLE",
+    "bottomConnector": "DOUBLE",
+    "leftConnector": "SINGLE",
+    "image": "41.png"
+  },
+  {
+    "type": "Shield",
+    "topConnector": "NONE",
+    "rightConnector": "NONE",
+    "bottomConnector": "UNIVERSAL",
+    "leftConnector": "DOUBLE",
+    "image": "42.png"
+  },
+  {
+    "type": "Shield",
+    "topConnector": "NONE",
+    "rightConnector": "DOUBLE",
+    "bottomConnector": "DOUBLE",
+    "leftConnector": "DOUBLE",
+    "image": "43.png"
+  },
+  {
+    "type": "Shield",
+    "topConnector": "SINGLE",
+    "rightConnector": "DOUBLE",
+    "bottomConnector": "SINGLE",
+    "leftConnector": "DOUBLE",
+    "image": "44.png"
+  },
+  {
+    "type": "Shield",
+    "topConnector": "NONE",
+    "rightConnector": "NONE",
+    "bottomConnector": "SINGLE",
+    "leftConnector": "UNIVERSAL",
+    "image": "45.png"
+  },
+  {
+    "type": "Shield",
+    "topConnector": "NONE",
+    "rightConnector": "DOUBLE",
+    "bottomConnector": "DOUBLE",
+    "leftConnector": "UNIVERSAL",
+    "image": "46.png"
+  },
+  {
+    "type": "AlienCabin",
+    "topConnector": "DOUBLE",
+    "rightConnector": "NONE",
+    "bottomConnector": "NONE",
+    "leftConnector": "UNIVERSAL",
+    "alienColor": "BROWN",
+    "image": "47.png"
+  },
+  {
+    "type": "AlienCabin",
+    "topConnector": "NONE",
+    "rightConnector": "SINGLE",
+    "bottomConnector": "NONE",
+    "leftConnector": "UNIVERSAL",
+    "alienColor": "BROWN",
+    "image": "48.png"
+  },
+  {
+    "type": "AlienCabin",
+    "topConnector": "NONE",
+    "rightConnector": "NONE",
+    "bottomConnector": "DOUBLE",
+    "leftConnector": "UNIVERSAL",
+    "alienColor": "BROWN",
+    "image": "49.png"
+  },
+  {
+    "type": "AlienCabin",
+    "topConnector": "NONE",
+    "rightConnector": "UNIVERSAL",
+    "bottomConnector": "NONE",
+    "leftConnector": "NONE",
+    "alienColor": "BROWN",
+    "image": "50.png"
+  },
+  {
+    "type": "AlienCabin",
+    "topConnector": "NONE",
+    "rightConnector": "DOUBLE",
+    "bottomConnector": "DOUBLE",
+    "leftConnector": "DOUBLE",
+    "alienColor": "BROWN",
+    "image": "51.png"
+  },
+  {
+    "type": "AlienCabin",
+    "topConnector": "NONE",
+    "rightConnector": "DOUBLE",
+    "bottomConnector": "SINGLE",
+    "leftConnector": "DOUBLE",
+    "alienColor": "BROWN",
+    "image": "52.png"
+  },
+  {
+    "type": "AlienCabin",
+    "topConnector": "NONE",
+    "rightConnector": "UNIVERSAL",
+    "bottomConnector": "SINGLE",
+    "leftConnector": "NONE",
+    "alienColor": "PURPLE",
+    "image": "53.png"
+  },
+  {
+    "type": "AlienCabin",
+    "topConnector": "NONE",
+    "rightConnector": "UNIVERSAL",
+    "bottomConnector": "NONE",
+    "leftConnector": "DOUBLE",
+    "alienColor": "PURPLE",
+    "image": "54.png"
+  },
+  {
+    "type": "AlienCabin",
+    "topConnector": "SINGLE",
+    "rightConnector": "UNIVERSAL",
+    "bottomConnector": "NONE",
+    "leftConnector": "NONE",
+    "alienColor": "PURPLE",
+    "image": "55.png"
+  },
+  {
+    "type": "AlienCabin",
+    "topConnector": "NONE",
+    "rightConnector": "UNIVERSAL",
+    "bottomConnector": "NONE",
+    "leftConnector": "NONE",
+    "alienColor": "PURPLE",
+    "image": "56.png"
+  },
+  {
+    "type": "AlienCabin",
+    "topConnector": "NONE",
+    "rightConnector": "SINGLE",
+    "bottomConnector": "DOUBLE",
+    "leftConnector": "SINGLE",
+    "alienColor": "PURPLE",
+    "image": "57.png"
+  },
+  {
+    "type": "AlienCabin",
+    "topConnector": "NONE",
+    "rightConnector": "SINGLE",
+    "bottomConnector": "SINGLE",
+    "leftConnector": "SINGLE",
+    "alienColor": "PURPLE",
+    "image": "58.png"
+  },
+  {
+    "type": "LinkTile",
+    "topConnector": "SINGLE",
+    "rightConnector": "UNIVERSAL",
+    "bottomConnector": "DOUBLE",
+    "leftConnector": "UNIVERSAL",
+    "image": "59.png"
+  },
+  {
+    "type": "LinkTile",
+    "topConnector": "DOUBLE",
+    "rightConnector": "UNIVERSAL",
+    "bottomConnector": "NONE",
+    "leftConnector": "UNIVERSAL",
+    "image": "60.png"
+  },
+  {
+    "type": "LinkTile",
+    "topConnector": "UNIVERSAL",
+    "rightConnector": "SINGLE",
+    "bottomConnector": "DOUBLE",
+    "leftConnector": "UNIVERSAL",
+    "image": "61.png"
+  },
+  {
+    "type": "LinkTile",
+    "topConnector": "UNIVERSAL",
+    "rightConnector": "DOUBLE",
+    "bottomConnector": "NONE",
+    "leftConnector": "UNIVERSAL",
+    "image": "62.png"
+  },
+  {
+    "type": "LinkTile",
+    "topConnector": "UNIVERSAL",
+    "rightConnector": "DOUBLE",
+    "bottomConnector": "DOUBLE",
+    "leftConnector": "UNIVERSAL",
+    "image": "63.png"
+  },
+  {
+    "type": "LinkTile",
+    "topConnector": "SINGLE",
+    "rightConnector": "UNIVERSAL",
+    "bottomConnector": "SINGLE",
+    "leftConnector": "UNIVERSAL",
+    "image": "64.png"
+  },
+  {
+    "type": "LinkTile",
+    "topConnector": "NONE",
+    "rightConnector": "SINGLE",
+    "bottomConnector": "UNIVERSAL",
+    "leftConnector": "UNIVERSAL",
+    "image": "65.png"
+  },
+  {
+    "type": "LinkTile",
+    "topConnector": "NONE",
+    "rightConnector": "SINGLE",
+    "bottomConnector": "UNIVERSAL",
+    "leftConnector": "UNIVERSAL",
+    "image": "66.png"
+  },
+  {
+    "type": "Engine",
+    "thrust": 1,
+    "topConnector": "NONE",
+    "rightConnector": "DOUBLE",
+    "bottomConnector": "NONE",
+    "leftConnector": "UNIVERSAL",
+    "image": "67.png"
+  },
+  {
+    "type": "Engine",
+    "thrust": 1,
+    "topConnector": "SINGLE",
+    "rightConnector": "NONE",
+    "bottomConnector": "NONE",
+    "leftConnector": "UNIVERSAL",
+    "image": "68.png"
+  },
+  {
+    "type": "Engine",
+    "thrust": 1,
+    "topConnector": "NONE",
+    "rightConnector": "UNIVERSAL",
+    "bottomConnector": "NONE",
+    "leftConnector": "NONE",
+    "image": "69.png"
+  },
+  {
+    "type": "Engine",
+    "thrust": 1,
+    "topConnector": "NONE",
+    "rightConnector": "UNIVERSAL",
+    "bottomConnector": "NONE",
+    "leftConnector": "NONE",
+    "image": "70.png"
+  },
+  {
+    "type": "Engine",
+    "thrust": 1,
+    "topConnector": "SINGLE",
+    "rightConnector": "NONE",
+    "bottomConnector": "NONE",
+    "leftConnector": "NONE",
+    "image": "71.png"
+  },
+  {
+    "type": "Engine",
+    "thrust": 1,
+    "topConnector": "SINGLE",
+    "rightConnector": "NONE",
+    "bottomConnector": "NONE",
+    "leftConnector": "NONE",
+    "image": "72.png"
+  },
+  {
+    "type": "Engine",
+    "thrust": 1,
+    "topConnector": "SINGLE",
+    "rightConnector": "SINGLE",
+    "bottomConnector": "NONE",
+    "leftConnector": "NONE",
+    "image": "73.png"
+  },
+  {
+    "type": "Engine",
+    "thrust": 1,
+    "topConnector": "DOUBLE",
+    "rightConnector": "NONE",
+    "bottomConnector": "NONE",
+    "leftConnector": "NONE",
+    "image": "74.png"
+  },
+  {
+    "type": "Engine",
+    "thrust": 1,
+    "topConnector": "DOUBLE",
+    "rightConnector": "NONE",
+    "bottomConnector": "NONE",
+    "leftConnector": "NONE",
+    "image": "75.png"
+  },
+  {
+    "type": "Engine",
+    "thrust": 1,
+    "topConnector": "DOUBLE",
+    "rightConnector": "UNIVERSAL",
+    "bottomConnector": "NONE",
+    "leftConnector": "NONE",
+    "image": "76.png"
+  },
+  {
+    "type": "Engine",
+    "thrust": 1,
+    "topConnector": "UNIVERSAL",
+    "rightConnector": "DOUBLE",
+    "bottomConnector": "NONE",
+    "leftConnector": "NONE",
+    "image": "77.png"
+  },
+  {
+    "type": "Engine",
+    "thrust": 1,
+    "topConnector": "NONE",
+    "rightConnector": "UNIVERSAL",
+    "bottomConnector": "NONE",
+    "leftConnector": "SINGLE",
+    "image": "78.png"
+  },
+  {
+    "type": "Engine",
+    "thrust": 1,
+    "topConnector": "DOUBLE",
+    "rightConnector": "SINGLE",
+    "bottomConnector": "NONE",
+    "leftConnector": "SINGLE",
+    "image": "79.png"
+  },
+  {
+    "type": "Engine",
+    "thrust": 1,
+    "topConnector": "UNIVERSAL",
+    "rightConnector": "NONE",
+    "bottomConnector": "NONE",
+    "leftConnector": "SINGLE",
+    "image": "80.png"
+  },
+  {
+    "type": "Engine",
+    "thrust": 1,
+    "topConnector": "UNIVERSAL",
+    "rightConnector": "DOUBLE",
+    "bottomConnector": "NONE",
+    "leftConnector": "SINGLE",
+    "image": "81.png"
+  },
+  {
+    "type": "Engine",
+    "thrust": 1,
+    "topConnector": "NONE",
+    "rightConnector": "SINGLE",
+    "bottomConnector": "NONE",
+    "leftConnector": "DOUBLE",
+    "image": "82.png"
+  },
+  {
+    "type": "Engine",
+    "thrust": 1,
+    "topConnector": "SINGLE",
+    "rightConnector": "DOUBLE",
+    "bottomConnector": "NONE",
+    "leftConnector": "SINGLE",
+    "image": "83.png"
+  },
+  {
+    "type": "Engine",
+    "thrust": 1,
+    "topConnector": "DOUBLE",
+    "rightConnector": "NONE",
+    "bottomConnector": "NONE",
+    "leftConnector": "DOUBLE",
+    "image": "84.png"
+  },
+  {
+    "type": "Engine",
+    "thrust": 1,
+    "topConnector": "UNIVERSAL",
+    "rightConnector": "SINGLE",
+    "bottomConnector": "NONE",
+    "leftConnector": "DOUBLE",
+    "image": "85.png"
+  },
+  {
+    "type": "Engine",
+    "thrust": 1,
+    "topConnector": "NONE",
+    "rightConnector": "NONE",
+    "bottomConnector": "NONE",
+    "leftConnector": "UNIVERSAL",
+    "image": "86.png"
+  },
+  {
+    "type": "Engine",
+    "thrust": 1,
+    "topConnector": "NONE",
+    "rightConnector": "NONE",
+    "bottomConnector": "NONE",
+    "leftConnector": "UNIVERSAL",
+    "image": "87.png"
+  },
+  {
+    "type": "Engine",
+    "thrust": 2,
+    "topConnector": "NONE",
+    "rightConnector": "UNIVERSAL",
+    "bottomConnector": "NONE",
+    "leftConnector": "UNIVERSAL",
+    "image": "88.png"
+  },
+  {
+    "type": "Engine",
+    "thrust": 2,
+    "topConnector": "DOUBLE",
+    "rightConnector": "NONE",
+    "bottomConnector": "NONE",
+    "leftConnector": "UNIVERSAL",
+    "image": "89.png"
+  },
+  {
+    "type": "Engine",
+    "thrust": 2,
+    "topConnector": "SINGLE",
+    "rightConnector": "NONE",
+    "bottomConnector": "NONE",
+    "leftConnector": "NONE",
+    "image": "90.png"
+  },
+  {
+    "type": "Engine",
+    "thrust": 2,
+    "topConnector": "SINGLE",
+    "rightConnector": "UNIVERSAL",
+    "bottomConnector": "NONE",
+    "leftConnector": "NONE",
+    "image": "91.png"
+  },
+  {
+    "type": "Engine",
+    "thrust": 2,
+    "topConnector": "DOUBLE",
+    "rightConnector": "NONE",
+    "bottomConnector": "NONE",
+    "leftConnector": "NONE",
+    "image": "92.png"
+  },
+  {
+    "type": "Engine",
+    "thrust": 2,
+    "topConnector": "UNIVERSAL",
+    "rightConnector": "SINGLE",
+    "bottomConnector": "NONE",
+    "leftConnector": "NONE",
+    "image": "93.png"
+  },
+  {
+    "type": "Engine",
+    "thrust": 2,
+    "topConnector": "SINGLE",
+    "rightConnector": "SINGLE",
+    "bottomConnector": "NONE",
+    "leftConnector": "SINGLE",
+    "image": "94.png"
+  },
+  {
+    "type": "Engine",
+    "thrust": 2,
+    "topConnector": "DOUBLE",
+    "rightConnector": "DOUBLE",
+    "bottomConnector": "NONE",
+    "leftConnector": "DOUBLE",
+    "image": "95.png"
+  },
+  {
+    "type": "Engine",
+    "thrust": 2,
+    "topConnector": "UNIVERSAL",
+    "rightConnector": "NONE",
+    "bottomConnector": "NONE",
+    "leftConnector": "DOUBLE",
+    "image": "96.png"
+  },
+  {
+    "type": "Battery",
+    "piles": 2,
+    "topConnector": "UNIVERSAL",
+    "rightConnector": "SINGLE",
+    "bottomConnector": "DOUBLE",
+    "leftConnector": "NONE",
+    "image": "97.png"
+  },
+  {
+    "type": "Battery",
+    "piles": 2,
+    "topConnector": "UNIVERSAL",
+    "rightConnector": "DOUBLE",
+    "bottomConnector": "NONE",
+    "leftConnector": "NONE",
+    "image": "98.png"
+  },
+  {
+    "type": "Battery",
+    "piles": 2,
+    "topConnector": "UNIVERSAL",
+    "rightConnector": "DOUBLE",
+    "bottomConnector": "SINGLE",
+    "leftConnector": "NONE",
+    "image": "99.png"
+  },
+  {
+    "type": "Battery",
+    "piles": 2,
+    "topConnector": "DOUBLE",
+    "rightConnector": "SINGLE",
+    "bottomConnector": "DOUBLE",
+    "leftConnector": "SINGLE",
+    "image": "100.png"
+  },
+  {
+    "type": "Battery",
+    "piles": 2,
+    "topConnector": "UNIVERSAL",
+    "rightConnector": "NONE",
+    "bottomConnector": "NONE",
+    "leftConnector": "SINGLE",
+    "image": "101.png"
+  },
+  {
+    "type": "Battery",
+    "piles": 2,
+    "topConnector": "UNIVERSAL",
+    "rightConnector": "SINGLE",
+    "bottomConnector": "SINGLE",
+    "leftConnector": "SINGLE",
+    "image": "102.png"
+  },
+  {
+    "type": "Battery",
+    "piles": 2,
+    "topConnector": "UNIVERSAL",
+    "rightConnector": "DOUBLE",
+    "bottomConnector": "DOUBLE",
+    "leftConnector": "DOUBLE",
+    "image": "103.png"
+  },
+  {
+    "type": "Battery",
+    "piles": 2,
+    "topConnector": "NONE",
+    "rightConnector": "NONE",
+    "bottomConnector": "NONE",
+    "leftConnector": "UNIVERSAL",
+    "image": "104.png"
+  },
+  {
+    "type": "Battery",
+    "piles": 2,
+    "topConnector": "NONE",
+    "rightConnector": "NONE",
+    "bottomConnector": "NONE",
+    "leftConnector": "UNIVERSAL",
+    "image": "105.png"
+  },
+  {
+    "type": "Battery",
+    "piles": 2,
+    "topConnector": "NONE",
+    "rightConnector": "UNIVERSAL",
+    "bottomConnector": "NONE",
+    "leftConnector": "UNIVERSAL",
+    "image": "106.png"
+  },
+  {
+    "type": "Battery",
+    "piles": 2,
+    "topConnector": "UNIVERSAL",
+    "rightConnector": "NONE",
+    "bottomConnector": "NONE",
+    "leftConnector": "UNIVERSAL",
+    "image": "107.png"
+  },
+  {
+    "type": "Battery",
+    "piles": 3,
+    "topConnector": "SINGLE",
+    "rightConnector": "NONE",
+    "bottomConnector": "DOUBLE",
+    "leftConnector": "NONE",
+    "image": "108.png"
+  },
+  {
+    "type": "Battery",
+    "piles": 3,
+    "topConnector": "SINGLE",
+    "rightConnector": "SINGLE",
+    "bottomConnector": "DOUBLE",
+    "leftConnector": "NONE",
+    "image": "109.png"
+  },
+  {
+    "type": "Battery",
+    "piles": 3,
+    "topConnector": "DOUBLE",
+    "rightConnector": "NONE",
+    "bottomConnector": "NONE",
+    "leftConnector": "NONE",
+    "image": "110.png"
+  },
+  {
+    "type": "Battery",
+    "piles": 3,
+    "topConnector": "DOUBLE",
+    "rightConnector": "SINGLE",
+    "bottomConnector": "NONE",
+    "leftConnector": "NONE",
+    "image": "111.png"
+  },
+  {
+    "type": "Battery",
+    "piles": 3,
+    "topConnector": "DOUBLE",
+    "rightConnector": "DOUBLE",
+    "bottomConnector": "SINGLE",
+    "leftConnector": "NONE",
+    "image": "112.png"
+  },
+  {
+    "type": "Battery",
+    "piles": 3,
+    "topConnector": "NONE",
+    "rightConnector": "NONE",
+    "bottomConnector": "NONE",
+    "leftConnector": "SINGLE",
+    "image": "113.png"
+  },
+  {
+    "type": "Cabin",
+    "topConnector": "NONE",
+    "rightConnector": "NONE",
+    "bottomConnector": "UNIVERSAL",
+    "leftConnector": "SINGLE",
+    "image": "114.png"
+  },
+  {
+    "type": "Cabin",
+    "topConnector": "SINGLE",
+    "rightConnector": "DOUBLE",
+    "bottomConnector": "SINGLE",
+    "leftConnector": "SINGLE",
+    "image": "115.png"
+  },
+  {
+    "type": "Cabin",
+    "topConnector": "SINGLE",
+    "rightConnector": "DOUBLE",
+    "bottomConnector": "DOUBLE",
+    "leftConnector": "SINGLE",
+    "image": "116.png"
+  },
+  {
+    "type": "Cabin",
+    "topConnector": "DOUBLE",
+    "rightConnector": "NONE",
+    "bottomConnector": "NONE",
+    "leftConnector": "SINGLE",
+    "image": "117.png"
+  },
+  {
+    "type": "Cabin",
+    "topConnector": "DOUBLE",
+    "rightConnector": "SINGLE",
+    "bottomConnector": "NONE",
+    "leftConnector": "SINGLE",
+    "image": "118.png"
+  },
+  {
+    "type": "Cabin",
+    "topConnector": "DOUBLE",
+    "rightConnector": "SINGLE",
+    "bottomConnector": "DOUBLE",
+    "leftConnector": "SINGLE",
+    "image": "119.png"
+  },
+  {
+    "type": "Cabin",
+    "topConnector": "NONE",
+    "rightConnector": "SINGLE",
+    "bottomConnector": "UNIVERSAL",
+    "leftConnector": "DOUBLE",
+    "image": "120.png"
+  },
+  {
+    "type": "Cabin",
+    "topConnector": "SINGLE",
+    "rightConnector": "DOUBLE",
+    "bottomConnector": "NONE",
+    "leftConnector": "DOUBLE",
+    "image": "121.png"
+  },
+  {
+    "type": "Cabin",
+    "topConnector": "DOUBLE",
+    "rightConnector": "SINGLE",
+    "bottomConnector": "DOUBLE",
+    "leftConnector": "DOUBLE",
+    "image": "122.png"
+  },
+  {
+    "type": "Cabin",
+    "topConnector": "UNIVERSAL",
+    "rightConnector": "NONE",
+    "bottomConnector": "NONE",
+    "leftConnector": "DOUBLE",
+    "image": "123.png"
+  },
+  {
+    "type": "Cabin",
+    "topConnector": "NONE",
+    "rightConnector": "SINGLE",
+    "bottomConnector": "NONE",
+    "leftConnector": "UNIVERSAL",
+    "image": "124.png"
+  },
+  {
+    "type": "Cabin",
+    "topConnector": "NONE",
+    "rightConnector": "SINGLE",
+    "bottomConnector": "SINGLE",
+    "leftConnector": "UNIVERSAL",
+    "image": "125.png"
+  },
+  {
+    "type": "Cabin",
+    "topConnector": "NONE",
+    "rightConnector": "DOUBLE",
+    "bottomConnector": "NONE",
+    "leftConnector": "UNIVERSAL",
+    "image": "126.png"
+  },
+  {
+    "type": "Cabin",
+    "topConnector": "SINGLE",
+    "rightConnector": "NONE",
+    "bottomConnector": "SINGLE",
+    "leftConnector": "UNIVERSAL",
+    "image": "127.png"
+  },
+  {
+    "type": "Cabin",
+    "topConnector": "SINGLE",
+    "rightConnector": "NONE",
+    "bottomConnector": "DOUBLE",
+    "leftConnector": "UNIVERSAL",
+    "image": "128.png"
+  },
+  {
+    "type": "Cabin",
+    "topConnector": "DOUBLE",
+    "rightConnector": "NONE",
+    "bottomConnector": "DOUBLE",
+    "leftConnector": "UNIVERSAL",
+    "image": "129.png"
+  },
+  {
+    "type": "Cabin",
+    "topConnector": "DOUBLE",
+    "rightConnector": "DOUBLE",
+    "bottomConnector": "NONE",
+    "leftConnector": "UNIVERSAL",
+    "image": "130.png"
+  },
+  {
+    "type": "CargoHold",
+    "size": 2,
+    "topConnector": "DOUBLE",
+    "rightConnector": "SINGLE",
+    "bottomConnector": "UNIVERSAL",
+    "leftConnector": "NONE",
+    "image": "131.png"
+  },
+  {
+    "type": "CargoHold",
+    "size": 2,
+    "topConnector": "DOUBLE",
+    "rightConnector": "SINGLE",
+    "bottomConnector": "UNIVERSAL",
+    "leftConnector": "SINGLE",
+    "image": "132.png"
+  },
+  {
+    "type": "CargoHold",
+    "size": 2,
+    "topConnector": "DOUBLE",
+    "rightConnector": "UNIVERSAL",
+    "bottomConnector": "NONE",
+    "leftConnector": "SINGLE",
+    "image": "133.png"
+  },
+  {
+    "type": "CargoHold",
+    "size": 2,
+    "topConnector": "NONE",
+    "rightConnector": "NONE",
+    "bottomConnector": "NONE",
+    "leftConnector": "UNIVERSAL",
+    "image": "134.png"
+  },
+  {
+    "type": "CargoHold",
+    "size": 2,
+    "topConnector": "NONE",
+    "rightConnector": "NONE",
+    "bottomConnector": "NONE",
+    "leftConnector": "UNIVERSAL",
+    "image": "135.png"
+  },
+  {
+    "type": "CargoHold",
+    "size": 2,
+    "topConnector": "NONE",
+    "rightConnector": "SINGLE",
+    "bottomConnector": "NONE",
+    "leftConnector": "UNIVERSAL",
+    "image": "136.png"
+  },
+  {
+    "type": "CargoHold",
+    "size": 2,
+    "topConnector": "NONE",
+    "rightConnector": "DOUBLE",
+    "bottomConnector": "NONE",
+    "leftConnector": "UNIVERSAL",
+    "image": "137.png"
+  },
+  {
+    "type": "CargoHold",
+    "size": 2,
+    "topConnector": "DOUBLE",
+    "rightConnector": "SINGLE",
+    "bottomConnector": "DOUBLE",
+    "leftConnector": "UNIVERSAL",
+    "image": "138.png"
+  },
+  {
+    "type": "CargoHold",
+    "size": 2,
+    "topConnector": "UNIVERSAL",
+    "rightConnector": "NONE",
+    "bottomConnector": "NONE",
+    "leftConnector": "UNIVERSAL",
+    "image": "139.png"
+  },
+  {
+    "type": "CargoHold",
+    "size": 3,
+    "topConnector": "NONE",
+    "rightConnector": "NONE",
+    "bottomConnector": "NONE",
+    "leftConnector": "SINGLE",
+    "image": "140.png"
+  },
+  {
+    "type": "CargoHold",
+    "size": 3,
+    "topConnector": "SINGLE",
+    "rightConnector": "NONE",
+    "bottomConnector": "SINGLE",
+    "leftConnector": "NONE",
+    "image": "141.png"
+  },
+  {
+    "type": "CargoHold",
+    "size": 3,
+    "topConnector": "NONE",
+    "rightConnector": "NONE",
+    "bottomConnector": "NONE",
+    "leftConnector": "SINGLE",
+    "image": "142.png"
+  },
+  {
+    "type": "CargoHold",
+    "size": 3,
+    "topConnector": "DOUBLE",
+    "rightConnector": "NONE",
+    "bottomConnector": "DOUBLE",
+    "leftConnector": "NONE",
+    "image": "143.png"
+  },
+  {
+    "type": "CargoHold",
+    "size": 3,
+    "topConnector": "SINGLE",
+    "rightConnector": "NONE",
+    "bottomConnector": "DOUBLE",
+    "leftConnector": "SINGLE",
+    "image": "144.png"
+  },
+  {
+    "type": "CargoHold",
+    "size": 3,
+    "topConnector": "DOUBLE",
+    "rightConnector": "NONE",
+    "bottomConnector": "SINGLE",
+    "leftConnector": "DOUBLE",
+    "image": "145.png"
+  },
+  {
+    "type": "CargoHoldRed",
+    "size": 1,
+    "topConnector": "NONE",
+    "rightConnector": "DOUBLE",
+    "bottomConnector": "SINGLE",
+    "leftConnector": "UNIVERSAL",
+    "image": "146.png"
+  },
+  {
+    "type": "CargoHoldRed",
+    "size": 1,
+    "topConnector": "NONE",
+    "rightConnector": "UNIVERSAL",
+    "bottomConnector": "NONE",
+    "leftConnector": "UNIVERSAL",
+    "image": "147.png"
+  },
+  {
+    "type": "CargoHoldRed",
+    "size": 1,
+    "topConnector": "SINGLE",
+    "rightConnector": "SINGLE",
+    "bottomConnector": "SINGLE",
+    "leftConnector": "UNIVERSAL",
+    "image": "148.png"
+  },
+  {
+    "type": "CargoHoldRed",
+    "size": 1,
+    "topConnector": "DOUBLE",
+    "rightConnector": "SINGLE",
+    "bottomConnector": "NONE",
+    "leftConnector": "UNIVERSAL",
+    "image": "149.png"
+  },
+  {
+    "type": "CargoHoldRed",
+    "size": 1,
+    "topConnector": "DOUBLE",
+    "rightConnector": "DOUBLE",
+    "bottomConnector": "DOUBLE",
+    "leftConnector": "UNIVERSAL",
+    "image": "150.png"
+  },
+  {
+    "type": "CargoHoldRed",
+    "size": 1,
+    "topConnector": "UNIVERSAL",
+    "rightConnector": "NONE",
+    "bottomConnector": "NONE",
+    "leftConnector": "UNIVERSAL",
+    "image": "151.png"
+  },
+  {
+    "type": "CargoHoldRed",
+    "size": 2,
+    "topConnector": "NONE",
+    "rightConnector": "NONE",
+    "bottomConnector": "NONE",
+    "leftConnector": "SINGLE",
+    "image": "152.png"
+  },
+  {
+    "type": "CargoHoldRed",
+    "size": 2,
+    "topConnector": "NONE",
+    "rightConnector": "DOUBLE",
+    "bottomConnector": "NONE",
+    "leftConnector": "SINGLE",
+    "image": "153.png"
+  },
+  {
+    "type": "CargoHoldRed",
+    "size": 2,
+    "topConnector": "NONE",
+    "rightConnector": "NONE",
+    "bottomConnector": "NONE",
+    "leftConnector": "DOUBLE",
+    "image": "154.png"
+  }
+]
